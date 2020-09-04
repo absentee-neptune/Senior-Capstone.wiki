@@ -4,4 +4,4 @@
 ### Progress:
 * September 2020
   * Potential Topic List
-  * 
+  * Topic Overview and Goals
