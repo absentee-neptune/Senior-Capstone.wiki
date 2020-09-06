@@ -1,2 +1,2 @@
 1. [Home Network Monitoring](https://github.com/absentee-neptune/Capstone/wiki/Home-Network-Monitoring)
-2. [Black Box Pen Testing of a Home Router](https://github.com/absentee-neptune/Capstone/wiki/Black-box-Pen-testing-of-a--home-Router)
+2. [Black Box Pen Testing of a Home Router](https://github.com/absentee-neptune/Capstone/wiki/Black-Box-Pen-Testing-of-a-Home-Router)
