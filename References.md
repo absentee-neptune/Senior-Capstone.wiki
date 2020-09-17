@@ -7,6 +7,8 @@ This would be a good reference for setting up our cloud environment.
 This reference would help for when we have to secure the network and point us towards what to be wary of and what specifically to look for to lockdown. 
 | |   |
 | [3](references#3) | 
-| |   |
+| |   |(Ruighaver, A. (2010). Organisational security requirements: An agile approach to Ubiquitous Information Security. Journal of Information Warfare, 9(1), 1-10. Retrieved September 17, 2020, from https://www.jstor.org/stable/26480486) |
+This reference would help to understand and evaluate the different requirements and challenges we may face in regards to information and how we analyze it.
 | [4](references#4) | 
-| |   |
+| |   | (Choi, J., Fershtman, C., & Gandal, N. (2010). NETWORK SECURITY: VULNERABILITIES AND DISCLOSURE POLICY. The Journal of Industrial Economics, 58(4), 868-894. Retrieved September 17, 2020, from http://www.jstor.org/stable/40985724) |
+This resource would help us to understand the disclosure policies for the information that we will be handling and making sure that we dont mishandle any information we view. 
