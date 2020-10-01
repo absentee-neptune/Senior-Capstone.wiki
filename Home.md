@@ -7,6 +7,6 @@
   * [[Topic Overview and Goals]]
   * [[Topic Decomposition]]
 * October
-  * [[Project 1 Progress Report]]
+  * [[Project 1 Data and Progress]]
 
 ### [[References]]
