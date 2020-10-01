@@ -6,5 +6,7 @@
   * [Potential Topic List](https://github.com/absentee-neptune/Capstone/wiki/Potential-Topic-List)
   * [[Topic Overview and Goals]]
   * [[Topic Decomposition]]
+* October
+  * [[Project 1 Progress Report]]
 
 ### [[References]]
