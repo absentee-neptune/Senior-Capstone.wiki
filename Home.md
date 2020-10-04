@@ -1,5 +1,7 @@
-# **CNCS Senior Capstone - Champlain College**
+## **CNCS Senior Capstone - Champlain College**
 ### Team Members: Brianna Guest, Isaac Reeves, Liam Sweeney
+
+***
 
 ### Progress:
 * September 2020
@@ -8,5 +10,7 @@
   * [[Topic Decomposition]]
 * October 2020
   * [[Project 1 Data and Progress]]
+
+***
 
 ### [[References]]
