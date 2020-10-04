@@ -1,5 +1,5 @@
 ### Data
-The scan was done from a desktop hard-wired into the network.
+The scan was done from a desktop hard-wired into the network.   
 The data of the NMAP scan was sorted into what aspects could be important to our Capstone project in a spreadsheet.
 * [NMAP Scan Data of Home Network (9/27/2020)](https://docs.google.com/spreadsheets/d/1vkQJD2FJViVHxPCuhkqzKOyeOosyNe0bdH_43vdmiK0/edit?usp=sharing)
 
