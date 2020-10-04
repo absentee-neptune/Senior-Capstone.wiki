@@ -1,4 +1,4 @@
-## **CNCS Senior Capstone - Champlain College**
+### **CNCS Senior Capstone - Champlain College**
 ### Team Members: Brianna Guest, Isaac Reeves, Liam Sweeney
 
 ***
