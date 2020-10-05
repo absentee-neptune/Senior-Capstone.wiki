@@ -1,10 +1,11 @@
 ### [[Home]]
-### Progress:
-* September 2020
-  * [Potential Topic List](https://github.com/absentee-neptune/Capstone/wiki/Potential-Topic-List)
-  * [[Topic Overview and Goals]]
-  * [[Topic Decomposition]]
-* October 2020
-  * [[Project 1 Data and Progress]]
+
+### Conception and Initiation:
+* [Potential Topic List](https://github.com/absentee-neptune/Capstone/wiki/Potential-Topic-List)
+
+### Defining and Planning:
+* [[Project 1 Data and Progress]]
+* [[Topic Overview and Goals]]
+* [[Topic Decomposition]]
 
 ### [[References]]
