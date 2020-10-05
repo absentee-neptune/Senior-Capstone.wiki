@@ -4,7 +4,7 @@
 ***
 
 ### Conception and Initiation:
-* [Potential Topic List](https://github.com/absentee-neptune/Capstone/wiki/Potential-Topic-List)
+* [[Potential Topic List]]
 
 ### Defining and Planning:
 * [[Topic Overview and Goals]]
