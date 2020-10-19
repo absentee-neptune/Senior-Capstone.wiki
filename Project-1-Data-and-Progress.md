@@ -13,3 +13,5 @@ These scans are the direct NMAP data file for October 18th. Done on the same des
 ### Progress Report
 Based on the first scan, 31 ports were open from the 14 hosts that were identified on the network at the time.    
 There were devices and ports open that could not be identified which caused us to start looking for threats within the network.
+
+For More Information on the Progress of Project 1, go to: [Project 1 Milestone Objectives](https://github.com/absentee-neptune/Senior-Capstone/blob/master/nmap_scans/nmap%2010-18-20%205G.xml)
