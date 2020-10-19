@@ -8,4 +8,5 @@
 * [[Topic Decomposition]]
 * [[Project 1 Data and Progress]]
 
+### [[Home Netowrk Diagram]]
 ### [[References]]
