@@ -1,1 +1,1 @@
-### [Project 1 Progress Demo](https://drive.google.com/file/d/1TXWDMDFNfswKKZwtYZg59-pn0TUGsbkb/view)
+### [Project 1 Progress Demo Video](https://drive.google.com/file/d/1TXWDMDFNfswKKZwtYZg59-pn0TUGsbkb/view)
