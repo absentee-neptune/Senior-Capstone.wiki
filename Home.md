@@ -13,5 +13,5 @@
 
 ***
 
-### [[Home Netowrk Diagram]]
+### [[Home Netowork Diagram]]
 ### [[References]]
