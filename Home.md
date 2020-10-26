@@ -15,7 +15,7 @@
 * [[Project 2 Milestone]]
 * [[Concerns and Implications]]
 
-### Monitoring
+### Monitoring:
 
 ***
 
