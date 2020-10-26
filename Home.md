@@ -9,11 +9,10 @@
 ### Defining and Planning:
 * [[Topic Overview and Goals]]
 * [[Topic Decomposition]]
-* [[Project 1 Data and Progress]]
-* [[Project 1 Progress Demo]]
+* [[Project 1 Milestone]]
 
 ### Execution
-* [[Project 2 Objectives]]
+* [[Project 2 Milestone]]
 * [[Concerns and Implications]]
 
 ### Monitoring
