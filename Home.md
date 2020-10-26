@@ -11,7 +11,7 @@
 * [[Topic Decomposition]]
 * [[Project 1 Milestone]]
 
-### Execution
+### Execution:
 * [[Project 2 Milestone]]
 * [[Concerns and Implications]]
 
