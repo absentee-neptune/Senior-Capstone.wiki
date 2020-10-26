@@ -8,5 +8,5 @@
 | | This reference would help to understand and evaluate the different requirements and challenges we may face in regards to information and how we analyze it. |
 | [4] | (Choi, J., Fershtman, C., & Gandal, N. (2010). NETWORK SECURITY: VULNERABILITIES AND DISCLOSURE POLICY. The Journal of Industrial Economics, 58(4), 868-894. Retrieved September 17, 2020, from http://www.jstor.org/stable/40985724) |
 | | This resource would help us to understand the disclosure policies for the information that we will be handling and making sure that we don't mishandle any information we view. |
-| [5] | Bada, M., & Nurse, J. R. (2020). The social and psychological impact of cyberattacks. In Emerging Cyber Threats and Cognitive Vulnerabilities (pp. 73-92). Academic Press. |
+| [5] | Bada, M., & Nurse, J. R. (2020). The social and psychological impact of cyberattacks. In Emerging Cyber Threats and Cognitive Vulnerabilities (pp. 73-92). Academic Press. https://www.researchgate.net/publication/338313135_The_social_and_psychological_impact_of_cyberattacks |
 | | This resource would help us look at what some of the possibly social impacts of a cyberattack may look like, in regards to how it might effect peoples use of certain applications. This resource would be especially important in regard to those applications we use for doing school work, both educational and communicational. 
