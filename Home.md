@@ -12,6 +12,12 @@
 * [[Project 1 Data and Progress]]
 * [[Project 1 Progress Demo]]
 
+### Execution
+* [[Project 2 Objectives]]
+* [[Concerns and Implications]]
+
+### Monitoring
+
 ***
 
 ### [[Home Network Diagram]]
