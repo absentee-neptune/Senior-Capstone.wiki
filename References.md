@@ -10,16 +10,8 @@
 | | This resource would help us to understand the disclosure policies for the information that we will be handling and making sure that we don't mishandle any information we view. |
 | [5] | Bada, M., & Nurse, J. R. (2020). The social and psychological impact of cyberattacks. In Emerging Cyber Threats and Cognitive Vulnerabilities (pp. 73-92). Academic Press. https://www.researchgate.net/publication/338313135_The_social_and_psychological_impact_of_cyberattacks |
 | | This resource would help us look at what some of the possibly social impacts of a cyberattack may look like, in regards to how it might effect peoples use of certain applications. This resource would be especially important in regard to those applications we use for doing school work, both educational and communications.
-| [6] |
+| [6] | Villamizar, M., Garcés, O., Ochoa, L., Castro, H., Salamanca, L., Verano, M., Casallas, R., Gil, S., Valencia, C., Zambrano, A., & Lang, M. (2017). Cost comparison of running web applications in the cloud using monolithic, microservice, and AWS Lambda architectures. Service Oriented Computing and Applications, 11(2), 233–247. https://doi.org/10.1007/s11761-017-0208-y
 | |
-| [7] |
+| [7] | Langat, P. K., Merwe, P. van der, Ikin, T., & Reader, H. C. (2011). CAT-7 Cable Evaluation for Square Kilometre Array Analogue Signal Transport. SAIEE Africa Research Journal, 102(1), 2–7. https://doi.org/10.23919/SAIEE.2011.8531562
 | |
-| [8] |
-| |
-| [9] |
-| |
-| [10] |
-| |
-| [11] |
-| |
-
+| [8] | Villamizar, M., Garcés, O., Ochoa, L., Castro, H., Salamanca, L., Verano, M., Casallas, R., Gil, S., Valencia, C., Zambrano, A., & Lang, M. (2017). Cost comparison of running web applications in the cloud using monolithic, microservice, and AWS Lambda architectures. Service Oriented Computing and Applications, 11(2), 233–247. https://doi.org/10.1007/s11761-017-0208-y
