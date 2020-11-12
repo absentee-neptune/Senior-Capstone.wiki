@@ -15,3 +15,4 @@
 | [7] | Langat, P. K., Merwe, P. van der, Ikin, T., & Reader, H. C. (2011). CAT-7 Cable Evaluation for Square Kilometre Array Analogue Signal Transport. SAIEE Africa Research Journal, 102(1), 2–7. https://doi.org/10.23919/SAIEE.2011.8531562
 | |
 | [8] | Villamizar, M., Garcés, O., Ochoa, L., Castro, H., Salamanca, L., Verano, M., Casallas, R., Gil, S., Valencia, C., Zambrano, A., & Lang, M. (2017). Cost comparison of running web applications in the cloud using monolithic, microservice, and AWS Lambda architectures. Service Oriented Computing and Applications, 11(2), 233–247. https://doi.org/10.1007/s11761-017-0208-y
+| |
