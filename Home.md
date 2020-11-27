@@ -14,7 +14,7 @@
 ### Execution:
 * [[Project 2 Milestone]]
 * [[Concerns and Implications]]
-* [[Abstract, Promblem, and Purpose]]
+* [[Abstract, Problem, and Purpose]]
 * [[Project 2 Demonstration]]
 
 ### Monitoring:
