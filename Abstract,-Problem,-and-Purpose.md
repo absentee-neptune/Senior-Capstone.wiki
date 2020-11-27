@@ -1,0 +1,3 @@
+**Abstract**    
+Securing a home network security is during a time of remote learning and working is vitally important. Without proper security protocols, sensitive information can be easily accessible by malicious individuals over the internet. By monitoring a home network with a SIEM on a Cloud System, internet traffic information from the use of video and online learning platforms can be recorded. This capstone project is an investigation into home network security with the increased use of these platforms during the COVID-19 Pandemic, looking for any anomalies that might signal security problems.
+
