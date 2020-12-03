@@ -8,6 +8,7 @@
 ### Defining and Planning:
 * [[Topic Overview and Goals]]
 * [[Topic Decomposition]]
+* [[Background and History]]
 * [[Project 1 Milestone]]
 
 ### Execution:
