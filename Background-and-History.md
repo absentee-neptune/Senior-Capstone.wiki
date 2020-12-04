@@ -23,7 +23,7 @@ The roots of VOIP can trace back all the way to the 1920s, but the programs that
 # References
 
 Correia, A.-P. (n.d.). The Evolution and Diffusion of Learning Management Systems: The Case of Canvas LMS. In Driving Educational Change: 
-    Innovations in Action. Retrieved December 4, 2020, from https://ohiostate.pressbooks.pub/drivechange/chapter/the-evolution-and-diffusion- of-learning-management-systems-the-case-of-canvas-lms/
+    Innovations in Action. Retrieved December 4, 2020, from https://ohiostate.pressbooks.pub/drivechange/chapter/the-evolution-and-diffusion-of-learning-management-systems-the-case-of-canvas-lms/
 
 Secara, I.-A. (2020). Zoombombing – the end-to-end fallacy. Network Security, 2020(8), 13–17. https://doi.org/10.1016/S1353-4858(20)30094-5
 
