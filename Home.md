@@ -3,7 +3,8 @@
 
 ***
 
-### Capstone Design:
+### Capstone Design
+
 **Core Prject Documentation**:
 * [[Potential Topic List]]
 * [[Topic Overview and Goals]]
@@ -13,7 +14,7 @@
 * [[Concerns and Implications]]
 * [[References]]
 
-**Milestones**
+**Milestones**:
 * [[Project 1 Milestone]]
 * [[Project 2 Milestone]]
 * [[Project 2 Demonstration]]
