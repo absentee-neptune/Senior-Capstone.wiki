@@ -3,7 +3,7 @@
 ***
 
 ### Capstone Design
-**Core Prject Documentation**:
+**Core Project Documentation**:
 * [[Potential Topic List]]
 * [[Topic Overview and Goals]]
 * [[Topic Decomposition]]
