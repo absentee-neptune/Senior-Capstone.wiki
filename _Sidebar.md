@@ -2,24 +2,23 @@
 
 ***
 
-### Conception and Initiation:
+### Capstone Design
+**Core Prject Documentation**:
 * [[Potential Topic List]]
-
-### Defining and Planning:
 * [[Topic Overview and Goals]]
 * [[Topic Decomposition]]
 * [[Background and History]]
-* [[Project 1 Milestone]]
-
-### Execution:
-* [[Project 2 Milestone]]
-* [[Concerns and Implications]]
 * [[Abstract, Problem, and Purpose]]
+* [[Concerns and Implications]]
+* [[References]]
+
+**Milestones**:
+* [[Project 1 Milestone]]
+* [[Project 2 Milestone]]
 * [[Project 2 Demonstration]]
 
-### Monitoring:
+### Capstone Implementation
 
 ***
 
 ### [[Home Network Diagram]]
-### [[References]]
