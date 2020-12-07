@@ -9,3 +9,4 @@ Project 2 focuses on the execution of the Custom Home Network with the set and c
 
 ### Related Pages
 * [Project 2 Milestone Objectives](https://github.com/absentee-neptune/Senior-Capstone/projects/3)
+* [[Project 2 Demonstration]]
