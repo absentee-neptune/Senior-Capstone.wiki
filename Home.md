@@ -15,16 +15,15 @@
 * [[References]]
 
 **Milestones**:
+* [[Home Network Diagram]]
 * [[Project 1 Milestone]]
 * [[Project 2 Milestone]]
 * [[Project 2 Demonstration]]
+
+***
 
 ### Capstone Implementation
 * [[Sprint 1]]
 * [[Sprint 2]]
 * [[Sprint 3]]
 * [[Sprint 4]]
-
-***
-
-### [[Home Network Diagram]]
