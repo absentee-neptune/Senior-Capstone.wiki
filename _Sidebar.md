@@ -17,7 +17,6 @@
 * [[Home Network Diagram]]
 * [[Project 1 Milestone]]
 * [[Project 2 Milestone]]
-* [[Project 2 Demonstration]]
 
 ***
 
