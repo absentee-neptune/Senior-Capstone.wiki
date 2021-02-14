@@ -3,3 +3,6 @@ Over the course of this week, I began working on the research into vulnerabiliti
 
 ### Week 2 - Sprint 1 Week 1
 Over the course of this week, much was accomplished. We finally labelled all of the networking equipment and the locations the pertain to around the apartment, including the individual wires going to each computer. Additionally, there was more information put into the research of Zoom Vulnerabilities, leading to the discovery of many catastrophic findings including remote desktop access. Furthermore, the helpdesk ticket system was set-up utilizing google forms and their email distribution system. 
+
+### Week 3 - Sprint 1 Week 2
+Over the course of this week, more research was done into the vulnerabilities surrounding the zoom meeting platform. This information, though nothing unknown to the public previously gives a good idea of what vulnerabilities to look for in the coming sprints. The researched vulnerabilities include, another means for remote desktop, control of camera, control of microphone, network speed bottlenecking and gaining control over meeting environments without proper permissions. 
