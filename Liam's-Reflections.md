@@ -4,3 +4,6 @@ For our first week back I began working on creating a server that could host our
 
 ### Week 2 - Sprint 1 Week 1
 For our second week I began looking into implementing an already previously built ELK setup in EC2 on Bri's PC. We will need to install a program call WinLogBeat to ship logs from our network through the windows system to the VM ELK stack. This program I plan on installing in the week to come. This week I also began looking into Inspace and the possible vulnerabilities associated with it. 
+
+### Week 3 - Sprint 1 Week 2
+For the second week I looked into setting the ELK stack up on Bri's PC physically, as transporting the logs from EC2 to the router wasn't as simple to workaround. The ELK stack setup on the PC ran into issues with initiating the bash script required for the program, which led to our team exploring alternate methods until a workaround for the bash issue is found. In the week to come I plan on attempting to fix the setup issues with Windows ELK and then work with Isaac to ship our router logged to ELK to be filtered and visualized. I also plan on reaching out to the founder of Inspace for more information and potentially more access to the program.  
