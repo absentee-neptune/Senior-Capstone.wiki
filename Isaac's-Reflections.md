@@ -6,3 +6,6 @@ Over the course of this week, much was accomplished. We finally labelled all of 
 
 ### Week 3 - Sprint 1 Week 2
 Over the course of this week, more research was done into the vulnerabilities surrounding the zoom meeting platform. This information, though nothing unknown to the public previously gives a good idea of what vulnerabilities to look for in the coming sprints. The researched vulnerabilities include, another means for remote desktop, control of camera, control of microphone, network speed bottlenecking and gaining control over meeting environments without proper permissions. 
+
+### Week 4 - Sprint 2 week 1
+Over the course of this week, I began to research the vulnerabilities on common home routers and the default settings associated with those routers. The information was rather different and the common vulnerabilities are rather easy to execute. This was a very different field of vulnerability research, but works in tandem with the research I worked on the previous weeks. Additionally, we contacted the telecom company that was in charge of our router and need to assess different ways to achieve the log forwarding.
