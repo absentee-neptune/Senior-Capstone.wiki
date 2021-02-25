@@ -1,7 +1,5 @@
 ### [Sprint 1 Project Board](https://github.com/absentee-neptune/Senior-Capstone/projects/5)
 
-### [Helpdesk Ticket Form](https://forms.gle/AmbhNNrhq9RMMESHA)
-
 ### [Sprint 1 Report & Demonstration]()
 
 ***
@@ -14,6 +12,8 @@ The purpose of this sprint is to delve into researching Learning Management Serv
 * Sort through logs to find out which ones are within the focus of the project
 * Create visualizations of the data
 * Research the vulnerabilities that are found
+
+[Helpdesk Ticket Form](https://forms.gle/AmbhNNrhq9RMMESHA)
 
 [[Canvas LMS Vulnerabilities Research]]
 
