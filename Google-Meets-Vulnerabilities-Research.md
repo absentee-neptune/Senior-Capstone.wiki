@@ -1,3 +1,8 @@
+What it has access to:
+* Microphone
+* Camera
+* Computer Screen
+
 Common Google Meets Vulnerabilities found so far:
 * Identity theft leading to unauthorized access to meetings, based on social engineering
   * When someone asks for entry to a meeting, only their name set on their google account is shown to the host, not their mail-id (email address)
