@@ -14,3 +14,7 @@ The purpose of this sprint is to delve into researching Learning Management Serv
 * Sort through logs to find out which ones are within the focus of the project
 * Create visualizations of the data
 * Research the vulnerabilities that are found
+
+***
+
+### [[Sprint 1 References]]
