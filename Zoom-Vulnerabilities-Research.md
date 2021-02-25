@@ -14,6 +14,8 @@ Common Zoom Vulnerabilities:
   * commonly used for the purpose of installing rootkits or executing malicious code.
 * The ability to execute code inside of the zoom environment by exploiting the use of GIFs in the chat environment. This causes the javascript of the chat window to allow code to be executed when uploaded inside of a piece of media.
 * The ability to access router information using port 254 utilized by the zoom service. 
+* Zoom had an exploit utilizing the UNC Links of a windows system, allowing the password of windows users to be exposed to other users inside of the system.
+* Zoom had a exploit, allowing privilege escalation inside of the system where Zoom is installed, allowing a low privilege user to gain access to essential systems. 
 
 ***
 
