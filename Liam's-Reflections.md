@@ -7,3 +7,6 @@ For our second week I began looking into implementing an already previously buil
 
 ### Week 3 - Sprint 1 Week 2
 For the second week I looked into setting the ELK stack up on Bri's PC physically, as transporting the logs from EC2 to the router wasn't as simple to workaround. The ELK stack setup on the PC ran into issues with initiating the bash script required for the program, which led to our team exploring alternate methods until a workaround for the bash issue is found. In the week to come I plan on attempting to fix the setup issues with Windows ELK and then work with Isaac to ship our router logged to ELK to be filtered and visualized. I also plan on reaching out to the founder of Inspace for more information and potentially more access to the program.  
+
+### Week 4 - Sprint 1 Week 3
+For this week of the sprint there wasn't much that I was able to accomplish, as the Inspace team never responded to my correspondence, for the next upcoming week, I will try reaching out to a different member of the Inspace team to assist with my research. This week I also worked on the presentation of our work up until this point.
