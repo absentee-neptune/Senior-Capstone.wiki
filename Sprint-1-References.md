@@ -14,4 +14,17 @@
 | |   |
 | [7] | Reported Vulnerability of Identity Risk to Google Team in vain.Mail ID of Participant is necessary!! - Google Meet Community. (n.d.). Retrieved February 25, 2021, from https://support.google.com/meet/thread/53061768?hl=en |
 | |   |
-| [8] | 
+| [8] | “The 5 Most Common Router Attacks on a Network.” Intelligent CIO Europe, 16 Oct. 2017, www.intelligentcio.com/eu/2017/10/16/the-5-most-common-router-attacks-on-a-network/. 
+| |   |
+| [9] | Montalbano, Author: 																								Elizabeth, and Elizabeth Montalbano. “Report: Most Popular Home Routers Have 'Critical' Flaws.” Threatpost English Global Threatpostcom, threatpost.com/report-most-popular-home-routers-have-critical-flaws/157346/. 
+| |   |
+| [10]| “Popular Home Routers Plagued by Critical Security Flaws.” WeLiveSecurity, 10 July 2020, www.welivesecurity.com/2020/07/09/popular-home-routers-plagued-critical-security-flaws/. 
+| |   |
+| [11]| read, Cyber SecurityNews·2 min, and 2020 Alicia Hope·July 17. “Most Popular Home Routers Plagued by Known Vulnerabilities, Which Vendors Continue to Ignore.” CPO Magazine, 17 July 2020, www.cpomagazine.com/cyber-security/most-popular-home-routers-plagued-by-known-vulnerabilities-which-vendors-continue-to-ignore/. 
+| |   |
+| [12]| Wagenseil, Paul. “Your Router's Security Stinks: Here's How to Fix It.” Tom's Guide, Tom's Guide, 26 May 2020, www.tomsguide.com/us/home-router-security,news-19245.html. 
+| |   |
+| [13]| “Router Bugs Flaws Hacks and Vulnerabilities.” Router Security, routersecurity.org/bugs.php. 
+| |   |
+| [14]| Beardsley, Tod. “The Latest Zoom Security Vulnerabilities: What You Need to Know.” Rapid7 Blog, Rapid7 Blog, 16 Dec. 2020, blog.rapid7.com/2020/04/02/dispelling-zoom-bugbears-what-you-need-to-know-about-the-latest-zoom-vulnerabilities/. 
+| |   |
