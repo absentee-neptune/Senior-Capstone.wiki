@@ -4,6 +4,7 @@ What it has access to:
 * Computer Screen
 
 Common Zoom Vulnerabilities:
+
 *Lack of end-to-end encryption allows malicious actors to intercept data as the information is coming across the internet. 
   *Allows the capturing of camera, chat and microphone information from transmitted packets
   *Allows the facilitation of Zoom Bombing.
@@ -13,3 +14,7 @@ Common Zoom Vulnerabilities:
   * commonly used for the purpose of installing rootkits or executing malicious code.
 *The ability to execute code inside of the zoom environment by exploiting the use of GIFs in the chat environment. This causes the javascript of the chat window to allow code to be executed when uploaded inside of a piece of media.
 *The ability to access router information using port 254 utilized by the zoom service. 
+
+***
+
+[[Sprint 1 References]]
