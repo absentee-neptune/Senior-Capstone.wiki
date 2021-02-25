@@ -28,3 +28,11 @@
 | |   |
 | [14]| Beardsley, Tod. “The Latest Zoom Security Vulnerabilities: What You Need to Know.” Rapid7 Blog, Rapid7 Blog, 16 Dec. 2020, blog.rapid7.com/2020/04/02/dispelling-zoom-bugbears-what-you-need-to-know-about-the-latest-zoom-vulnerabilities/. 
 | |   |
+| [15]| Miller, Matt. “Zoom Security Issues " Triaxiom Security.” Triaxiom Security, 19 Nov. 2020, www.triaxiomsecurity.com/2020/11/25/zoom-security-issues/. 
+| |   |
+| [16]| O'Flaherty, Kate. “Zoom Users Beware: Here Are Two Critical Reasons To Update Your App Now.” Forbes, Forbes Magazine, 4 June 2020, www.forbes.com/sites/kateoflahertyuk/2020/06/04/zoom-users-beware-here-are-two-critical-reasons-to-update-your-app/?sh=2ebe41e17670. 
+| |   |
+| [17]| “Search Results.” CVE, cve.mitre.org/cgi-bin/cvekey.cgi?keyword=zoom. 
+| |   |
+| [18]| “Zoom : Security Vulnerabilities.” Zoom : Security Vulnerabilities, www.cvedetails.com/vulnerability-list/vendor_id-2159/Zoom.html. 
+| |   |
