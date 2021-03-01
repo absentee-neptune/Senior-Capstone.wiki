@@ -9,3 +9,11 @@ This week was focused on creating an initial documentation template for the vuln
 ### Week 2 - Sprint 1 Week 2
 
 This week I focused on researching vulnerabilities with Google in general, as I found that most of the vulnerabilities from Google Meets stems from general Google ones. To change it up, I also spent some time researching vulnerabilities from IP providers that are generally used in a home environment. I still have all my notes physically written so I have to transfer them to the wiki in some way still. Along with research, I have been working with Liam and Isaac still with setting up ELK Stack and the ROuter to talk to each other. We have tried using the AWS ELK Stack environment but it didn't work, so we decided to use a physical Windows machine instead. We are at the endpoint in trying to see if the connection and logging will work. If not, we are going to try a physical Ubuntu machine. We are also discussing alternatives if that ends up not working as well.
+
+### Week 2 - Sprint 1 Week 3
+
+This week was focused on completing initial vulnerabilities documentation and start getting the Sprint 1 Report Demo all set with first the presentation. The presentation will cover what the sprint was supposed to accomplish, what was actually accomplished or not, and what nest steps are for Sprint 2. When then did a video presentation with the PowerPoint to be able to show any actual documentation when needed for a better understanding of our process.
+
+### Week 2 - Sprint 1 Week 4
+
+We presented our Sprint 1 Demo to Devin and he had a lot of helpful feedback, especially with our Syslog issue. We are now going to rework Sprint 2 a bit to reflect what was completed and not in Sprint 1. Devin recommended a small private router to be able to gather logs, so while we choose one we are going to do Wireshark captures as a supplement.
