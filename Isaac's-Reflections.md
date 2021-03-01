@@ -9,3 +9,6 @@ Over the course of this week, more research was done into the vulnerabilities su
 
 ### Week 4 - Sprint 2 week 1
 Over the course of this week, I began to research the vulnerabilities on common home routers and the default settings associated with those routers. The information was rather different and the common vulnerabilities are rather easy to execute. This was a very different field of vulnerability research, but works in tandem with the research I worked on the previous weeks. Additionally, we contacted the telecom company that was in charge of our router and need to assess different ways to achieve the log forwarding.
+
+## Week 5 - Sprint 3 week 1
+Over the course of this week I did research into more vulnerabilities for Zoom and home routers. Time was also spent taking a look at routers for the extension on our wifi network to allow us to gather logs. The information for this allows us to forward the logs on the network that normally can't be retrieved by any other means.
