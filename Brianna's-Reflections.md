@@ -20,6 +20,6 @@ We presented our Sprint 1 Demo to Devin and he had a lot of helpful feedback, es
 
 ### Week 6 - Sprint 2 Week 1
 
-The group got together to look at different small third-party routers like Devin suggested and I AM LOVING IT (I name it Baby Router <3). We got it pretty quickly thanks to Amazon and was easy for Isaac to connect to our home network and start gathering the logs without the use of a SIEM. I started piecing together the research we did into a formal document while we waited for the router, but Liam has still yet to receive a response from the Inspace team about what they are doing for network security. I suggested doing another follow-up email to the team and while we wait for that, remake an EC2 on AWS for an ELK Stack and try to port forward our logs to them again.
+The group got together to look at different small third-party routers like Devin suggested and I AM LOVING IT (I name it Baby Router <3). We got it pretty quickly thanks to Amazon and was easy for Isaac to connect to our home network and start gathering the logs without the use of a SIEM. I started piecing together the research we did into a formal document while we waited for the router, but Liam has still yet to receive a response from the Inspace team about what they are doing for network security. I suggested doing another follow-up email to the team and while we wait for that, remake an EC2 on AWS for an ELK Stack and try to port forward our logs to them again as a task for next week.
 
 ### Week 7 - Sprint 2 Week 2
