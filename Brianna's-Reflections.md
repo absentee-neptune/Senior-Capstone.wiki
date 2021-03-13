@@ -6,14 +6,20 @@ Sprint 1 Kickoff for me was more of a planning, scheduling, and organizing any d
 
 This week was focused on creating an initial documentation template for the vulnerabilities of specific software related to Work/Learn from Home environments. Then I started to focus on researching the vulnerabilities of Google Meets. Liam and I have also been working on ideas to try to get access to the router logs from ELK, though Devin bought up a very good point to see if our server can actually talk to the router. Otherwise, we may have to rethink a portion of our project. So the next steps for next week are to figure that out and connect all research documentation to the wiki in some form.
 
-### Week 2 - Sprint 1 Week 2
+### Week 3 - Sprint 1 Week 2
 
 This week I focused on researching vulnerabilities with Google in general, as I found that most of the vulnerabilities from Google Meets stems from general Google ones. To change it up, I also spent some time researching vulnerabilities from IP providers that are generally used in a home environment. I still have all my notes physically written so I have to transfer them to the wiki in some way still. Along with research, I have been working with Liam and Isaac still with setting up ELK Stack and the ROuter to talk to each other. We have tried using the AWS ELK Stack environment but it didn't work, so we decided to use a physical Windows machine instead. We are at the endpoint in trying to see if the connection and logging will work. If not, we are going to try a physical Ubuntu machine. We are also discussing alternatives if that ends up not working as well.
 
-### Week 2 - Sprint 1 Week 3
+### Week 4 - Sprint 1 Week 3
 
 This week was focused on completing initial vulnerabilities documentation and start getting the Sprint 1 Report Demo all set with first the presentation. The presentation will cover what the sprint was supposed to accomplish, what was actually accomplished or not, and what nest steps are for Sprint 2. When then did a video presentation with the PowerPoint to be able to show any actual documentation when needed for a better understanding of our process.
 
-### Week 2 - Sprint 1 Week 4
+### Week 5 - Sprint 1 Week 4
 
 We presented our Sprint 1 Demo to Devin and he had a lot of helpful feedback, especially with our Syslog issue. We are now going to rework Sprint 2 a bit to reflect what was completed and not in Sprint 1. Devin recommended a small private router to be able to gather logs, so while we choose one we are going to do Wireshark captures as a supplement.
+
+### Week 6 - Sprint 2 Week 1
+
+The group got together to look at different small third-party routers like Devin suggested and I AM LOVING IT (I name it Baby Router <3). We got it pretty quickly thanks to Amazon and was easy for Isaac to connect to our home network and start gathering the logs without the use of a SIEM. I started piecing together the research we did into a formal document while we waited for the router, but Liam has still yet to receive a response from the Inspace team about what they are doing for network security. I suggested doing another follow-up email to the team and while we wait for that, remake an EC2 on AWS for an ELK Stack and try to port forward our logs to them again.
+
+### Week 7 - Sprint 2 Week 2
