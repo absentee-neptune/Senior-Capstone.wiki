@@ -1,5 +1,7 @@
 ### [Sprint 2 Project Board](https://github.com/absentee-neptune/Senior-Capstone/projects/6)
 
+### [Sprint 2 Report & Demonstration](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=83a5ac25-2a06-4fe9-822f-acf3003642d0)
+
 ***
 ### Overview:
 
