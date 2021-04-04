@@ -13,4 +13,8 @@ Over the course of this week, I began to research the vulnerabilities on common 
 ### Week 5 - Sprint 3 week 1
 Over the course of this week I did research into more vulnerabilities for Zoom and home routers. Time was also spent taking a look at routers for the extension on our wifi network to allow us to gather logs. The information for this allows us to forward the logs on the network that normally can't be retrieved by any other means.
 
-### Week 6 - Over the course of this week we deduced a new router was needed to facilitate our projecct. We procured a small GL.Net open source router with the capability of forwarding the logs to an external system. The week has mainly been consumed by research into our new router and the reconstruction of the Syslog environment on AWS.
+### Week 6 - Over the course of this week we deduced a new router was needed to facilitate our project. We procured a small GL.Net open source router with the capability of forwarding the logs to an external system. The week has mainly been consumed by research into our new router and the reconstruction of the Syslog environment on AWS.
+
+### Week 7 - Over the course of this week, our team worked on the integration of our new Gl.Inet router into our system. This allows us to look at the logs of our network traffic on the network without the need for an overly complicated setup. Additionally, we began researching the integration of the platforms necessary to analyze the traffic. 
+
+### Week 8 - Over the course of this week, our team began generating the logs for our network. We began to look at the network traffic that was being produced and began dividing that up by the software that the packets were used by. This allows us to single out programs for the future.
