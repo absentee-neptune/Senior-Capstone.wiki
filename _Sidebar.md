@@ -29,3 +29,5 @@
 
 **Documentation and Research**
 * [[Vulnerabilities during the Pandemic]]
+* [[Privacy Policy research and what Data is Commonly Collected by WFH services]]
+* [[How to Mitigate Vulnerabilities Risks]]
