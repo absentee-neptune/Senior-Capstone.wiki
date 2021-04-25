@@ -2,4 +2,11 @@
 
 ***
 
+### Overview: This sprint focuses on processing the data retrieved from data logs, visualizing the data through Fing and GL inet, and research methods to mitigate the vulnerabilities found from the most commonly used services.
+
 ### Key Tasks:
+* Data-mine Zoom
+* Create documentation (a wiki page) focusing on the vulnerabilities research
+* Download Fing and see how it would be useful for a home network vs. configuring a SIEM for a consumer with minimal technology knowledge but wanting to secure their home network
+* Create Documentation (a wiki page) on the Privacy Policies of the services seen most used
+* Create Documentation on how a tech-illiterate person can secure their home network better
