@@ -28,4 +28,4 @@
 * [[Sprint 4]]
 
 **Documentation and Research**
-* [[Vulnerabilities during the Pandemic]]
+* [[Vulnerabilities During the Pandemic]]
