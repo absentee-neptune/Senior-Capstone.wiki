@@ -16,3 +16,4 @@ This sprint focuses on processing the data retrieved from data logs, visualizing
 **Documents**
 * [[Vulnerabilities During the Pandemic]]
 * [[Privacy Policy research and what Data is Commonly Collected by WFH services]]
+* [[How to Mitigate Vulnerabilities Risks]]
