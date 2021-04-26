@@ -10,3 +10,7 @@ For the second week I looked into setting the ELK stack up on Bri's PC physicall
 
 ### Week 4 - Sprint 1 Week 3
 For this week of the sprint there wasn't much that I was able to accomplish, as the Inspace team never responded to my correspondence, for the next upcoming week, I will try reaching out to a different member of the Inspace team to assist with my research. This week I also worked on the presentation of our work up until this point.
+
+### Week 5 - Sprint 1 Week 4
+
+In this week we presented our first demo of the project and received feedback on what we needed to improve on, such as getting another router to forward logs. Until we have the logging setup properly we will be using Wireshark captures to look at our network activity. 
