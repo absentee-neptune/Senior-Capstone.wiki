@@ -13,4 +13,16 @@ Technical Setup:
 
 Admin Panel setup:
 * Browsed to plug-ins
- ** asterisk16
+* Installed adblock
+* Installed asterisk16
+* Installed asterisk16-res-stun-monitor
+* Installed base-files
+* Installed blkif
+* Installed bridge
+* Installed busybox
+* Installed ca-bundle
+* Installed collectd
+* Installed collectd-mod-logfile
+* Installed collectd-mod-network
+* Installed collectd-mod-syslog
+These features allowed us to collect and monitor the data being brought into the router.
