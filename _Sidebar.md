@@ -28,6 +28,6 @@
 * [[Sprint 4]]
 
 **Documentation and Research**
-* [[Vulnerabilities during the Pandemic]]
-* [[Privacy Policy research and what Data is Commonly Collected by WFH services]]
+* [[Vulnerabilities During the Pandemic]]
+* [[Privacy Policy Research and What Data is Commonly Collected by WFH Services]]
 * [[How to Mitigate Vulnerabilities Risks]]
