@@ -12,6 +12,10 @@
 * [[Background and History]]
 * [[Abstract, Problem, and Purpose]]
 * [[Concerns and Implications]]
+* [[Implementing GL. inet]]
+* [[Implementing Solarwinds]]
+* [[Implementing Network Switches]]
+* [[Implementing Syslog]] 
 * [[References]]
 
 **Milestones**:
