@@ -29,4 +29,4 @@ Admin Panel setup:
 * Installed daemonlogger
 * Installed logd
 
-These features allowed us to collect and monitor the data being brought into the router.
+These features allowed us to collect and monitor the data being brought into the router. Additionally, the logs from the logd service and the network traffic was sent to our internal syslog server.
