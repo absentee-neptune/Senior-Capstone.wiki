@@ -14,3 +14,10 @@ For this week of the sprint there wasn't much that I was able to accomplish, as 
 ### Week 5 - Sprint 1 Week 4
 
 In this week we presented our first demo of the project and received feedback on what we needed to improve on, such as getting another router to forward logs. Until we have the logging setup properly we will be using Wireshark captures to look at our network activity. 
+
+### Week 6 - Sprint 2 Week 1
+
+For this week we researched and purchased a mini router for the purpose of forwarding our logs. Once it was connected we were able to generate logs without the use of a SIEM. Unfortunately for this week, the team at Inspace failed to respond to yet another email sent out to a different member of the team on their network security/privacy policies. While 
+
+### Week 7 - Sprint 2 Week 2
+
