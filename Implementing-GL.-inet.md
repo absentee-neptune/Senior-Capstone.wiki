@@ -12,3 +12,5 @@ Technical Setup:
 * Changed the admin username for the router
 
 Admin Panel setup:
+* Browsed to plug-ins
+* * asterisk16
