@@ -2,13 +2,13 @@ When it was discovered that our router was not compatible with the network traff
 
 Physical Setup:
 
--Plug router into the wall 
--Plug the GL.inet router into the current router to create a localized network
+* Plug router into the wall 
+* Plug the GL.inet router into the current router to create a localized network
 
 Technical Setup:
--Browse to ip of 192.168.8.1
--Selected English as the language
--Created admin password for the router
--Changed the admin username for the router
+* Browse to ip of 192.168.8.1
+* Selected English as the language
+* Created admin password for the router
+* Changed the admin username for the router
 
 Admin Panel setup:
