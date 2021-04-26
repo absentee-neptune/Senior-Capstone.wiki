@@ -1,7 +1,9 @@
 This is the implementation of the network switches:
 All commands are in cisco format
 Baldur:
+
 Switch> set system name Baldur
+
 Switch> enable secret ***********
 
 Switch> set spantree backbonefast enable
