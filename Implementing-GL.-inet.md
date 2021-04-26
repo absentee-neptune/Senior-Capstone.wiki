@@ -13,4 +13,4 @@ Technical Setup:
 
 Admin Panel setup:
 * Browsed to plug-ins
- * asterisk16
+ ** asterisk16
