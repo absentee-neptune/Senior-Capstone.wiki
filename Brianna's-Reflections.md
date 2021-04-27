@@ -22,4 +22,13 @@ We presented our Sprint 1 Demo to Devin and he had a lot of helpful feedback, es
 
 The group got together to look at different small third-party routers like Devin suggested and I AM LOVING IT (I name it Baby Router <3). We got it pretty quickly thanks to Amazon and was easy for Isaac to connect to our home network and start gathering the logs without the use of a SIEM. I started piecing together the research we did into a formal document while we waited for the router, but Liam has still yet to receive a response from the Inspace team about what they are doing for network security. I suggested doing another follow-up email to the team and while we wait for that, remake an EC2 on AWS for an ELK Stack and try to port forward our logs to them again as a task for next week.
 
-### Week 7 - Sprint 2 Week 2
+### Week 12 - Sprint 3 Week 4
+
+Sorry for not writing a reflection for a bit but I just got a full-time job! I started right away so the hours have definitely affected my schoolwork but I am trying my best to focus on Capstone these last few weeks. Sprint 3 went great. Our group had in-depth conversations about where our project is going, what has changed so far (like not using the server we were trying to make anymore) to focusing out network security as a whole, and what can be used that we learned to help others. A lot of research was done this Sprint. We are meeting with Devin next week for our Sprint 3 report to see what he thinks.
+
+### Week 13 - Sprint 4 Week 1
+
+Devin is supporting our shift in our project and encouraged us to focus more on Github so we are making that a goal to accomplish by the end of next week. We definitely need to focus on proper documentation and representing that with our Github since we want to be proud of the work we are doing. Isaac and I have even talked about starting a blog about our project and we can continue contributing to it after graduation. Devin also recommended that we label ourselves to the roles we kind of put ourselves in and talk about why we shift our capstone project focus for our final presentation.
+
+### Week 14 - Sprint 4 Week 2
+
