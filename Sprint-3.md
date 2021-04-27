@@ -18,3 +18,7 @@ This sprint focuses on processing the data retrieved from data logs, visualizing
 * [[Vulnerabilities During the Pandemic]]
 * [[Privacy Policy research and what Data is Commonly Collected by WFH services]]
 * [[How to Mitigate Vulnerabilities Risks]]
+* [[Implementing GL. inet]]
+* [[Implementing Solarwinds]]
+* [[Implementing Network Switches]]
+* [[Implementing Syslog]] 
