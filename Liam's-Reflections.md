@@ -17,7 +17,32 @@ In this week we presented our first demo of the project and received feedback on
 
 ### Week 6 - Sprint 2 Week 1
 
-For this week we researched and purchased a mini router for the purpose of forwarding our logs. Once it was connected we were able to generate logs without the use of a SIEM. Unfortunately for this week, the team at Inspace failed to respond to yet another email sent out to a different member of the team on their network security/privacy policies. While 
+For this week we researched and purchased a mini router for the purpose of forwarding our logs. Once it was connected we were able to generate logs without the use of a SIEM. Unfortunately for this week, the team at Inspace failed to respond to yet another email sent out to a different member of the team on their network security/privacy policies. While waiting for the Inspace team to respond I helped with setting up our previous Syslog environment in AWS. 
 
 ### Week 7 - Sprint 2 Week 2
 
+This week we worked on integrating the new mini router into our network, allowing us to inspect all our network traffic. I began looking into alternate SIEMs for usage on the home network.
+
+### Week 8 - Sprint 2 Week 3 
+
+This week we began generating logs on the network and looking at the network traffic already being created. We started to categorize some of the traffic that was being generat3ed into what services were being used.
+
+### Week 9 - Sprint 3 Week 1 
+
+This week we worked on installing Solarwinds Orion which was a monitoring and management software we had decided to try using for the project as another form of monitoring. We also worked on researching vulnerabilities in the services that we were using, and analysis of the logs that we created previously. 
+
+### Week 10 - Sprint 3 week 2 
+
+This week our team finished installing Solarwinds Orion and began using it to analyze the network traffic on top of our other network monitoring, ensuring that our logging was accurate and catching all traffic.
+
+### Week 11 - Sprint 3 Week 3 
+
+In this week we focused on using Solarwinds logs on the three services that we had focused on most for this project. This way we could limit the number of logs that we had to look at.
+
+### Week 12 - Sprint 3 Week 4 
+
+Our group met to talk about the state of the project and focus on what we found to be the most important as well as the direction we wanted to take the project based on our findings. We also did more research into vulnerabilities and the privacy policies of the services that we looked into.
+
+### Week 13 - Sprint  4 Week 1
+
+After meeting with Devin, we decided to focus on improving our GitHub by updating it and reorganizing it so that it is more comprehensive, and includes all of our documentation and research in full. We have begun to figure out what 'roles' each of us will take on when it comes to the project, based on what we did throughout the project.
