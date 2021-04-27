@@ -12,10 +12,6 @@
 * [[Background and History]]
 * [[Abstract, Problem, and Purpose]]
 * [[Concerns and Implications]]
-* [[Implementing GL. inet]]
-* [[Implementing Solarwinds]]
-* [[Implementing Network Switches]]
-* [[Implementing Syslog]] 
 * [[References]]
 
 **Milestones**:
@@ -35,3 +31,7 @@
 * [[Vulnerabilities During the Pandemic]]
 * [[Privacy Policy Research and What Data is Commonly Collected by WFH Services]]
 * [[How to Mitigate Vulnerabilities Risks]]
+* [[Implementing GL. inet]]
+* [[Implementing Solarwinds]]
+* [[Implementing Network Switches]]
+* [[Implementing Syslog]] 
