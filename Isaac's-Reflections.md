@@ -30,3 +30,15 @@ Over the course of this week, our team has continued the installation of Solarwi
 
 ### Week 11 - Sprint 3 week 3
 Over the course of this week, our team has been looking at network traffic, focusing out npm on solarwinds to focus on the 3 softwares defined in out capstone. This cuts out our other network traffic to prevent bottlenecking in our network while still allowing us to monitor the pertinent information. 
+
+### Week 12 - Sprint 3 week 4
+Over the course of this week, the team analyzed more network traffic and looked at potential vulnerabilities inside of the network. This had some issues as the information was needing to be narrowed down for the proper information to be analyzed. This lead our team to look at the options in narrowing the information down using methods of the platforms we were using
+
+### Week 13 - Sprint 4 week 1
+Over the course of this week, our team began looking at the information relating to our capstone and decided to begin narrowing the focus. This lead us to focus more on the home network aspect of the capstone as we had created more progress in that aspect. This minimized out methods of analysis for the virtual meeting platforms.
+
+### Week 14 - Sprint 4 week 2
+Began focusing more on the information of the Beryl router purchased for the project, honing in on that as more of the major points for the capstone's end. Additionally, increased focus into the solarwinds forwarding and method that can be used in a home environment to secure the information for the user. 
+
+### Week 15 - Sprint 4 week 3 
+Continued to work on focusing the information to a point. Our lack of single direction has made it difficult to properly reign in the project to be completely conherent.
