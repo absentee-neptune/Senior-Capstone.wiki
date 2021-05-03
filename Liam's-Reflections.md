@@ -46,3 +46,7 @@ Our group met to talk about the state of the project and focus on what we found 
 ### Week 13 - Sprint  4 Week 1
 
 After meeting with Devin, we decided to focus on improving our GitHub by updating it and reorganizing it so that it is more comprehensive, and includes all of our documentation and research in full. We have begun to figure out what 'roles' each of us will take on when it comes to the project, based on what we did throughout the project.
+
+### Week 14 - Sprint 4 Week 2
+
+After meeting as a group, I took the role of being in charge of our privacy policy and vulnerability research, both updating the GitHub and presenting on it in the future. I added our vulnerability research on all of our services to the GitHub, which Isaac later was able to build upon with his findings on Zoom. I also researched and compiled the commonly shared policies that were used in the privacy policies of the services that we were investigating.  
